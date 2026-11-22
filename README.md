@@ -4,8 +4,15 @@ To install the app, download and open the APK file
 
 Compatibility is so far restricted to Android.
 
-19.11.2026 - VERSION 43
+22.11.2026 - VERSION 44
+Security
+- https conection
 
+New features
+- minor bug fixes
+
+
+19.11.2026 - VERSION 43
 New features:
 - change display name
 - change group name (for leaders)
